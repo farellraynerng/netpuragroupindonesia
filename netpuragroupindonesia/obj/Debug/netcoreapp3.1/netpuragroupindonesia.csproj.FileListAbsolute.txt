@@ -1,0 +1,14 @@
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.exe
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.deps.json
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.runtimeconfig.json
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.runtimeconfig.dev.json
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.dll
+E:\Portofolio\netpuragroupindonesia\bin\Debug\netcoreapp3.1\netpuragroupindonesia.pdb
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.csproj.AssemblyReference.cache
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.GeneratedMSBuildEditorConfig.editorconfig
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.AssemblyInfoInputs.cache
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.AssemblyInfo.cs
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.csproj.CoreCompileInputs.cache
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.dll
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.pdb
+E:\Portofolio\netpuragroupindonesia\obj\Debug\netcoreapp3.1\netpuragroupindonesia.genruntimeconfig.cache
